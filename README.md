@@ -1,10 +1,10 @@
 # Car Damage Detection
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://car-damage-detection11.streamlit.app/)
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://car-damage-detection-yolo.streamlit.app/)
 
 Detects car damage in photos with a YOLO11n object-detection model, served through a Streamlit web app.
 
-**Live demo:** https://car-damage-detection11.streamlit.app/
+**Live demo:** https://car-damage-detection-yolo.streamlit.app/
 
 Upload a car photo and the app draws a box around each damaged area, with the damage type and the model's confidence.
 
